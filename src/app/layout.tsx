@@ -1,7 +1,9 @@
 import "./globals.css";
 import "@fontsource/inter";
 
-export default function RootLayout({ children }) {
+import { ReactNode } from "react";
+
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR">
       <body className="font-sans bg-gray-100 text-gray-800">{children}</body>
